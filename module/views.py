@@ -23,7 +23,10 @@ class ModuleCreateView(APIView):
 
         course_object = get_object_or_404(Course,id=course_id)
 
-        self.check_object_permissions(request,course_object)
+        if course_object.trainer != request.user:
+            return Response(
+                {"error":"you cannot add module this course"}
+            )
 
         form_data = request.data
 

@@ -7,8 +7,8 @@ from rest_framework.generics import RetrieveUpdateDestroyAPIView
 
 
 from lesson.serializer import LessonsSerializer
-
 from lesson.models import Lessons
+from lesson.permission import IsTrainer
 
 from module.models import Module
 
@@ -17,13 +17,19 @@ class LessonsCreateView(APIView):
 
     authentication_classes = [authentication.TokenAuthentication]
 
-    permission_classes = [permissions.IsAdminUser]
+    permission_classes = [IsTrainer]
 
     def post(self,request,pk=None):
 
         module_id = pk
 
         module_object = get_object_or_404(Module,id=module_id)
+
+        if module_object.trainer != request.user:
+
+            return Response(
+                {"error":"you cannot add lesson this module"}
+            )
 
         form_data = request.data
 
@@ -42,7 +48,7 @@ class LessonsRetrieveUpdateDeleteView(RetrieveUpdateDestroyAPIView):
 
     authentication_classes = [authentication.TokenAuthentication]
 
-    permission_classes = [permissions.IsAdminUser]
+    permission_classes = [IsTrainer]
 
     serializer_class = LessonsSerializer
 

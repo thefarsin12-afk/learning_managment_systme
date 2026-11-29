@@ -10,9 +10,7 @@ class CourseSerializer(serializers.ModelSerializer):
     module = serializers.SerializerMethodField(read_only=True)
 
     total_module = serializers.SerializerMethodField(read_only=True)
-
     
-
     class Meta:
 
         model = Course

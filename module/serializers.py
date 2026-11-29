@@ -3,6 +3,7 @@ from rest_framework import serializers
 from module.models import Module
 
 from lesson.models import Lessons
+from lesson.serializer import LessonsSerializer
 
 class ModuleSerializer(serializers.ModelSerializer):
 
@@ -19,19 +20,19 @@ class ModuleSerializer(serializers.ModelSerializer):
         read_only_fields = ["id","course","trainer","created_at","updated_at","module_number"]
 
 
-    # def course_validation(self,validate_data):
+    def get_lesson(self,obj):
 
-    #     course = validate_data.get("course")
+        lesson_object = Lessons.objects.filter(module=obj)
 
-    #     if self.course not in validate_data:
+        serailzer_insatance = LessonsSerializer(lesson_object,many=True)
 
-    #         raise serializers.ValidationError('Course not exist')
+        return serailzer_insatance.data
 
-    #     return validate_data    
+    def get_lesson_count(self,obj):
 
-    # def get_lesson(self,obj):
+        return Lessons.objects.filter(module=obj).count()
 
-    #     lesson_object = Lessons.objects.filter(module=obj)
+
 
 
 
