@@ -66,8 +66,8 @@ POST http://127.0.0.1:8000/account/student/jwt/loggin/
 Content-Type: application/json
 
 {
-    "username":"zain",
-    "password":"zain@123"
+    "username":"farzi",
+    "password":"farzi@123"
 }
 
 #refresh Token generating
@@ -77,6 +77,25 @@ Content-Type: application/json
 
 {
     "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTA4MzY0MSwiaWF0IjoxNzk0OTk3MjQxLCJqdGkiOiIxODVhYjZkNTc0NDA0YjY2OGJjNjk1ZWJlNmEzYjRjNyIsInVzZXJfaWQiOiIyIn0.vTBWKCoAsXyqdHskO9Lp8wsEmFmRT6OfQS7bPMv-Q3Y"
+}
+
+# student profile update
+###
+PUT http://127.0.0.1:8000/account/student/profile/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1OTYzMjM0LCJpYXQiOjE3OTU5NjI5MzQsImp0aSI6IjU0NTNjN2NjOGMxMjQ3YjQ5YTMzNzc0ZWNiM2MyNGU2IiwidXNlcl9pZCI6IjUifQ.5tYqmgOD0Oj_dt_6u1Rx0os_SEelgpNLD5H3i3H0WGI
+
+{
+    "date_of_birth": "2005-05-15",
+    "bio": "Python Django Developer",
+    "skill": "Python, Django, MySQL, DRF",
+    "passout_year": "2026",
+    "gender": "male",
+    "profile_picture": null,
+    "student": 1,
+    "qualification": "BA Multimedia",
+    "linkedin_url": "https://www.linkedin.com/in/example",
+    "github_url": "https://github.com/example"
 }
 
 # ===== COURSE APPLICATION API =====

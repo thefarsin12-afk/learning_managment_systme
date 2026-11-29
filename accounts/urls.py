@@ -4,9 +4,11 @@ from accounts.views import CreateTrainerView
 from accounts.views import CreateSudentView
 from accounts.views import TrainerProfileUpdateView
 from accounts.views import GetMeTrainerProfileView
+from accounts.views import StudentProfileView
 
 from rest_framework.authtoken.views import ObtainAuthToken
 from rest_framework_simplejwt.views import TokenObtainPairView,TokenRefreshView
+
 
 urlpatterns = [
 
@@ -28,5 +30,7 @@ urlpatterns = [
     # student jwt loggin
     path('student/jwt/loggin/',TokenObtainPairView.as_view()),
     path('student/jwt/refresh/loggin/',TokenRefreshView.as_view()),
+
+    path('student/profile/',StudentProfileView.as_view()),
 
 ]

@@ -3,12 +3,15 @@ from django.shortcuts import render,get_object_or_404
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import authentication
+from rest_framework_simplejwt.authentication import JWTAuthentication
 
 from accounts.serializers import UserSerializer
 from accounts.models import User
 from accounts.permission import IsOwner
 from accounts.models import TrainerProfile
 from accounts.serializers import TrainerProfileSerializer
+from accounts.models import StudentProfile
+from accounts.serializers import StudentProfileSerailizer
 
 class CreateTrainerView(APIView):
 
@@ -89,6 +92,25 @@ class GetMeTrainerProfileView(APIView):
         return Response(data=serializer.data)
 
     
+class StudentProfileView(APIView):
 
+    authentication_classes = [JWTAuthentication]
 
+    permission_classes = [IsOwner]
+
+    def put(self,request):
+
+        form_data = request.data
+
+        student_object = StudentProfile.objects.get(student=request.user)
+
+        serializer_instance =  StudentProfileSerailizer(data=form_data,instance=student_object)
+
+        if serializer_instance.is_valid():
+
+         serializer_instance.save()
+
+         return Response(data=serializer_instance.data)
+
+        return Response(data=serializer_instance.errors)
 
