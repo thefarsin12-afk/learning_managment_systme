@@ -66,8 +66,8 @@ POST http://127.0.0.1:8000/account/student/jwt/loggin/
 Content-Type: application/json
 
 {
-    "username":"farzi",
-    "password":"farzi@123"
+    "username":"zain",
+    "password":"zain@123"
 }
 
 #refresh Token generating
@@ -252,21 +252,21 @@ Authorization: Token 6956bccee59c84c3f43b237e7d79850132a1e7af
 
 # api for enrollment
 ###
-POST http://127.0.0.1:8000/enrollments/2/activity/
+POST http://127.0.0.1:8000/enrollments/4/activity/
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDkzODYxLCJpYXQiOjE3OTYwOTM1NjEsImp0aSI6ImRlZjExNzA1ZmQyZTQ3M2VhZThmOWQwMWY2Yjk2ODc5IiwidXNlcl9pZCI6IjUifQ.lFeZ7Q_2gO8GUaTEy3l4IJDNzn0XRrAqC4yV8jWoeFU
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM3Mzg2LCJpYXQiOjE3OTYxMzcwODYsImp0aSI6IjdhMjMzZTM2OTZhOTQ1MDhiNjBiM2I5MWEwMGJiMjk1IiwidXNlcl9pZCI6IjIifQ.pryLte1ONSOdHXJVcb3q61kGtXsgm6ESotS4jOte-80
 
 # api for enrollment retrieve
 ###
-GET http://127.0.0.1:8000/enrollments/activity/1/
+GET http://127.0.0.1:8000/enrollments/activity/9/
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDk0OTM2LCJpYXQiOjE3OTYwOTQ2MzYsImp0aSI6IjliNGNmNGU2ZGNmNzQyMzk4OGZkNDRlNWVkMGQ2ZWU2IiwidXNlcl9pZCI6IjUifQ.ubEr82Cqt-oC0zHQ_rFD4WdaaVFQwoXVb6ZM2YfDkeM
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM3Mzg2LCJpYXQiOjE3OTYxMzcwODYsImp0aSI6IjdhMjMzZTM2OTZhOTQ1MDhiNjBiM2I5MWEwMGJiMjk1IiwidXNlcl9pZCI6IjIifQ.pryLte1ONSOdHXJVcb3q61kGtXsgm6ESotS4jOte-80
 
 # api for enrollment update
 ###
-PUT http://127.0.0.1:8000/enrollments/activity/2/
+PUT http://127.0.0.1:8000/enrollments/activity/1/
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDk0NDM3LCJpYXQiOjE3OTYwOTQxMzcsImp0aSI6IjIwNjljZTg3ZGMxNTRiNWU4NTc2MmVhYzRiM2VkYWUwIiwidXNlcl9pZCI6IjUifQ.z4eUHXO8tEzfpjYap0ZJ3vtAWn2NHknvTaUjSYJEhss
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM2Nzk0LCJpYXQiOjE3OTYxMzY0OTQsImp0aSI6IjFlMDA3NjI4MjRjZjRlNmJhNGQ0MDM0OTk2NGU5NjM3IiwidXNlcl9pZCI6IjUifQ.VB4hDbcgZZ_BTsLWDizLxWPfroiMeS--mbkGuYSgryA
 
 {
   "id": 2,
