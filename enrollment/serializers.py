@@ -2,7 +2,7 @@ from rest_framework import serializers
 
 from enrollment.models import Enrollment
 
-class Enrollment(serializers.ModelSerializer):
+class EnrollmentSerializer(serializers.ModelSerializer):
 
     class Meta:
 
