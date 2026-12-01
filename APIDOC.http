@@ -76,7 +76,7 @@ POST http://127.0.0.1:8000/account/student/jwt/refresh/loggin/
 Content-Type: application/json
 
 {
-    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTA4MzY0MSwiaWF0IjoxNzk0OTk3MjQxLCJqdGkiOiIxODVhYjZkNTc0NDA0YjY2OGJjNjk1ZWJlNmEzYjRjNyIsInVzZXJfaWQiOiIyIn0.vTBWKCoAsXyqdHskO9Lp8wsEmFmRT6OfQS7bPMv-Q3Y"
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjE4MDUyMiwiaWF0IjoxNzk2MDk0MTIyLCJqdGkiOiI4NDExYjdmNzc0MDY0NWE5YTIwNjQyMzVmZDIyOTM0ZCIsInVzZXJfaWQiOiI1In0.zVS5cv3Sy2c5A44ES65o6oRoSbkp3SJe7ghZV7PTt3Y"
 }
 
 # student profile update
@@ -201,7 +201,7 @@ Authorization: Token aee60a8fd36e49277dad070f598daaa27823e1c7
 
 
 
-# ===== LESSON APPLICATION =====
+# ===== LESSON APPLICATION API =====
 
 # api for add lesson
 ###
@@ -246,3 +246,39 @@ Authorization: Token 6956bccee59c84c3f43b237e7d79850132a1e7af
 DELETE http://127.0.0.1:8000/lessons/chapter/10/
 Accept: application/json
 Authorization: Token 6956bccee59c84c3f43b237e7d79850132a1e7af
+
+
+# ===== ENROLLEMENT APPLICATION API =====
+
+# api for enrollment
+###
+POST http://127.0.0.1:8000/enrollments/2/activity/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDkzODYxLCJpYXQiOjE3OTYwOTM1NjEsImp0aSI6ImRlZjExNzA1ZmQyZTQ3M2VhZThmOWQwMWY2Yjk2ODc5IiwidXNlcl9pZCI6IjUifQ.lFeZ7Q_2gO8GUaTEy3l4IJDNzn0XRrAqC4yV8jWoeFU
+
+# api for enrollment retrieve
+###
+GET http://127.0.0.1:8000/enrollments/activity/1/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDk0OTM2LCJpYXQiOjE3OTYwOTQ2MzYsImp0aSI6IjliNGNmNGU2ZGNmNzQyMzk4OGZkNDRlNWVkMGQ2ZWU2IiwidXNlcl9pZCI6IjUifQ.ubEr82Cqt-oC0zHQ_rFD4WdaaVFQwoXVb6ZM2YfDkeM
+
+# api for enrollment update
+###
+PUT http://127.0.0.1:8000/enrollments/activity/2/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDk0NDM3LCJpYXQiOjE3OTYwOTQxMzcsImp0aSI6IjIwNjljZTg3ZGMxNTRiNWU4NTc2MmVhYzRiM2VkYWUwIiwidXNlcl9pZCI6IjUifQ.z4eUHXO8tEzfpjYap0ZJ3vtAWn2NHknvTaUjSYJEhss
+
+{
+  "id": 2,
+  "status": "None Active",
+  "created_at": "2026-12-01T02:55:29.096243Z",
+  "updated_at": "2026-12-01T02:55:29.096264Z",
+  "course": 2,
+  "created_by": 5
+}
+
+# api for enrollment delete
+###
+DELETE http://127.0.0.1:8000/enrollments/activity/2/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDk0NDM3LCJpYXQiOjE3OTYwOTQxMzcsImp0aSI6IjIwNjljZTg3ZGMxNTRiNWU4NTc2MmVhYzRiM2VkYWUwIiwidXNlcl9pZCI6IjUifQ.z4eUHXO8tEzfpjYap0ZJ3vtAWn2NHknvTaUjSYJEhss
