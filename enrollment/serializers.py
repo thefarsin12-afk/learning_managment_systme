@@ -1,0 +1,17 @@
+from rest_framework import serializers
+
+from enrollment.models import Enrollment
+
+class Enrollment(serializers.ModelSerializer):
+
+    class Meta:
+
+        model = Enrollment
+
+        fields = "__all__" 
+
+        read_only_fields = {"id",
+                            "course",
+                            "created_by",
+                            "created_at",
+                            "updated_at"}

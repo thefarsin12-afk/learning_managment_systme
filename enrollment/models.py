@@ -9,7 +9,7 @@ class Enrollment(models.Model):
     course = models.ForeignKey(Course,on_delete=models.CASCADE)
 
     STATUS_CHOICES = (
-        
+
         ("Active","Active"),
         ("None Active","None Active"),
     )
