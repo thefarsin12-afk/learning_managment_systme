@@ -258,9 +258,9 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 
 # api for enrollment retrieve
 ###
-GET http://127.0.0.1:8000/enrollments/activity/9/
+GET http://127.0.0.1:8000/enrollments/activity/1/
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM3Mzg2LCJpYXQiOjE3OTYxMzcwODYsImp0aSI6IjdhMjMzZTM2OTZhOTQ1MDhiNjBiM2I5MWEwMGJiMjk1IiwidXNlcl9pZCI6IjIifQ.pryLte1ONSOdHXJVcb3q61kGtXsgm6ESotS4jOte-80
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM5ODY3LCJpYXQiOjE3OTYxMzk1NjcsImp0aSI6IjgxYTljMmY4ZDE0NTRlOWVhNTA2NGE2MGUzNjQ0YmY0IiwidXNlcl9pZCI6IjUifQ.ETlo74KhYW9HlatIkVd3g12ZBqEyTvRt_VS5uepHlBs
 
 # api for enrollment update
 ###
