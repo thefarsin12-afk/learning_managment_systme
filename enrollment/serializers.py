@@ -1,13 +1,16 @@
 from rest_framework import serializers
 
+from course.serializer import CourseSerializer
+
 from enrollment.models import Enrollment
 
-from course.models import Course
-from course.serializer import CourseSerializer
+from review.serializers import ReviewSerilazers
 
 class EnrollmentSerializer(serializers.ModelSerializer):
 
     course = CourseSerializer(read_only=True)
+
+    review = ReviewSerilazers(read_only=True)
 
     class Meta:
 

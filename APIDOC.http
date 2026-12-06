@@ -66,8 +66,8 @@ POST http://127.0.0.1:8000/account/student/jwt/loggin/
 Content-Type: application/json
 
 {
-    "username":"zain",
-    "password":"zain@123"
+    "username":"6876786779",
+    "password":"farzi@123"
 }
 
 #refresh Token generating
@@ -76,7 +76,7 @@ POST http://127.0.0.1:8000/account/student/jwt/refresh/loggin/
 Content-Type: application/json
 
 {
-    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjE4MDUyMiwiaWF0IjoxNzk2MDk0MTIyLCJqdGkiOiI4NDExYjdmNzc0MDY0NWE5YTIwNjQyMzVmZDIyOTM0ZCIsInVzZXJfaWQiOiI1In0.zVS5cv3Sy2c5A44ES65o6oRoSbkp3SJe7ghZV7PTt3Y"
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjY1NDUyOCwiaWF0IjoxNzk2NTY4MTI4LCJqdGkiOiJmMjUyMzI1YjhmOTc0OTUzODU4NTM5N2E1ZTU0ODA0NyIsInVzZXJfaWQiOiI1In0.OXnDBL3AgICN7xoJdyda7D3JxDLzVWF-ciVO3WaJq1k"
 }
 
 # student profile update
@@ -252,15 +252,15 @@ Authorization: Token 6956bccee59c84c3f43b237e7d79850132a1e7af
 
 # api for enrollment
 ###
-POST http://127.0.0.1:8000/enrollments/4/activity/
+POST http://127.0.0.1:8000/enrollments/7/activity/
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM3Mzg2LCJpYXQiOjE3OTYxMzcwODYsImp0aSI6IjdhMjMzZTM2OTZhOTQ1MDhiNjBiM2I5MWEwMGJiMjk1IiwidXNlcl9pZCI6IjIifQ.pryLte1ONSOdHXJVcb3q61kGtXsgm6ESotS4jOte-80
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY2Njc5LCJpYXQiOjE3OTY1NjYzNzksImp0aSI6IjkyZDUzYmExYjZjZDQxY2NiNWU3Mjc1MTY4OWUxMDRhIiwidXNlcl9pZCI6IjUifQ.YEBjA4EMMIapqMtE2jnJv6HCvtngqr0EcM9e3e5jsq0
 
 # api for enrollment retrieve
 ###
-GET http://127.0.0.1:8000/enrollments/activity/1/
+GET http://127.0.0.1:8000/enrollments/activity/12/
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTM5ODY3LCJpYXQiOjE3OTYxMzk1NjcsImp0aSI6IjgxYTljMmY4ZDE0NTRlOWVhNTA2NGE2MGUzNjQ0YmY0IiwidXNlcl9pZCI6IjUifQ.ETlo74KhYW9HlatIkVd3g12ZBqEyTvRt_VS5uepHlBs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY4NDQ2LCJpYXQiOjE3OTY1NjgxNDYsImp0aSI6ImEwODFlNDE2ODdiYzQ1MTdhODYwYzNlOWFlOTU4M2NjIiwidXNlcl9pZCI6IjUifQ.vuDVHcLqt0QdOgp5v3ioMigMOJ6Df9Tq1gqFiRN0D5M
 
 # api for enrollment update
 ###
@@ -282,3 +282,50 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 DELETE http://127.0.0.1:8000/enrollments/activity/2/
 Accept: application/json
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MDk0NDM3LCJpYXQiOjE3OTYwOTQxMzcsImp0aSI6IjIwNjljZTg3ZGMxNTRiNWU4NTc2MmVhYzRiM2VkYWUwIiwidXNlcl9pZCI6IjUifQ.z4eUHXO8tEzfpjYap0ZJ3vtAWn2NHknvTaUjSYJEhss
+
+# ===== REVIEW APPLICATION =====
+
+# api for review list
+###
+GET http://127.0.0.1:8000/reviews/feedback/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY3MzYwLCJpYXQiOjE3OTY1NjcwNjAsImp0aSI6ImIxNTc1YjlmMDYyZDQ1ZjY4MGU5ZTc4Y2FkNWRhN2YyIiwidXNlcl9pZCI6IjUifQ.-d3-bYL97CfEV9kE1f42KPIl2o2xZR61a3IEm8LvsPM
+
+# api for review add
+###
+POST  http://127.0.0.1:8000/reviews/12/feedback/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY2MTgwLCJpYXQiOjE3OTY1NjU4ODAsImp0aSI6IjNlYWVkNjg3MjMyMjRmODI4OWQ1OGIxYWMxMDJjMmM0IiwidXNlcl9pZCI6IjIifQ.HM8oBfUiy8MqBKb9epYSYF35CWpgTO9AjgwFsidSw8A
+
+{
+    "feedback":"Excellent course!",
+    "rating":"8.8"
+}
+
+# api for retrieve review
+###
+GET http://127.0.0.1:8000/reviews/feedback/3/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY4MDYxLCJpYXQiOjE3OTY1Njc3NjEsImp0aSI6IjkyMmIwMTViOWQyMDQyMGRhOGRhMGNiZTFlZmI3MDEwIiwidXNlcl9pZCI6IjUifQ.bMyBPOmVCf_hZ3BsW-ODfnoH5YI2NptiAZoWWUb8aS4
+
+
+# api for update review
+###
+PUT http://127.0.0.1:8000/reviews/feedback/3/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY4MDYxLCJpYXQiOjE3OTY1Njc3NjEsImp0aSI6IjkyMmIwMTViOWQyMDQyMGRhOGRhMGNiZTFlZmI3MDEwIiwidXNlcl9pZCI6IjUifQ.bMyBPOmVCf_hZ3BsW-ODfnoH5YI2NptiAZoWWUb8aS4
+
+{
+  "id": 3,
+  "feedback": "Excellent course",
+  "rating": "8.8",
+  "created_at": "2026-12-06T14:20:21.255278Z",
+  "updated_at": "2026-12-06T14:20:21.255331Z",
+  "enrollment": 12
+}
+
+# api for delete review
+###
+DELETE http://127.0.0.1:8000/reviews/feedback/3/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NTY4MDYxLCJpYXQiOjE3OTY1Njc3NjEsImp0aSI6IjkyMmIwMTViOWQyMDQyMGRhOGRhMGNiZTFlZmI3MDEwIiwidXNlcl9pZCI6IjUifQ.bMyBPOmVCf_hZ3BsW-ODfnoH5YI2NptiAZoWWUb8aS4
