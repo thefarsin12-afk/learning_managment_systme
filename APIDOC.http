@@ -113,17 +113,16 @@ Content-Type:  application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
 {
-    "title": " Full Stack Development",
-    "language": "Python",
-    "description": "Learn Python, Django, Django REST Framework, MySQL and API development.",
-    "trainer": 1,
+    "title": " App Development",
+    "language": "fluter",
+    "description": "Learn to app development",
     "duration": "6 Months",
     "price": "25000"
 }
 
 #api for retrieve course
 ###
-GET http://127.0.0.1:8000/course/courses/7/
+GET http://127.0.0.1:8000/course/courses/8/
 Accept: application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
@@ -158,22 +157,22 @@ Authorization: Token aee60a8fd36e49277dad070f598daaa27823e1c7
 
 #api for add module
 ###
-POST http://127.0.0.1:8000/modules/7/unit/
+POST http://127.0.0.1:8000/modules/8/unit/
 Content-Type: application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
 {
-    "title": "React Fundamenta",
-    "description": "Learn the basics of React programming.",
+    "title": "Fluter Fundamenta",
+    "description": "Learn the basics of fluter programming.",
     "topics": "Introduction to Python, Variables, Data Types, Operators, Conditional Statements, Loops"
 }
 
 
 #api for retrieve
 ###
-GET  http://127.0.0.1:8000/modules/unit/6/
+GET http://127.0.0.1:8000/modules/unit/13/
 Accept:application/json
-Authorization: Token aee60a8fd36e49277dad070f598daaa27823e1c7
+Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
 #api for update
 ###
@@ -199,13 +198,54 @@ DELETE http://127.0.0.1:8000/modules/unit/5/
 Accept:application/json
 Authorization: Token aee60a8fd36e49277dad070f598daaa27823e1c7
 
+# ===== TASK APPLICATION API =====
+
+#api for add to task
+###
+POST http://127.0.0.1:8000/tasks/13/assignment/
+Content-Type: application/json
+Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
+
+{
+    "title":"write a program logic",
+    "description":""
+}
+
+
+#api for retrive task
+###
+GET http://127.0.0.1:8000/tasks/assignment/1/
+Accept: application/json
+Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
+
+#api for update task
+###
+PUT http://127.0.0.1:8000/tasks/assignment/1/
+Content-Type: application/json
+Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
+
+{
+  "id": 1,
+  "title": "Write a program logic",
+  "description": "",
+  "created_at": "2026-12-10T15:52:19.528560Z",
+  "updated_at": "2026-12-10T15:52:19.528601Z",
+  "module": 13,
+  "created_by": 10
+}
+
+#api for delete task
+###
+DELETE http://127.0.0.1:8000/tasks/assignment/1/
+Accept: application/json
+Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
 
 # ===== LESSON APPLICATION API =====
 
 # api for add lesson
 ###
-POST http://127.0.0.1:8000/lessons/10/chapter/
+POST http://127.0.0.1:8000/lessons/13/chapter/
 Content-Type: application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
