@@ -12,11 +12,17 @@ class Task(models.Model):
 
     module = models.ForeignKey(Module,on_delete=models.CASCADE)
 
+    file = models.FileField(
+        upload_to="task_files/",
+        null=True,
+        blank=True
+    )
+
     created_by = models.ForeignKey(User,on_delete=models.CASCADE)
 
     created_at = models.DateTimeField(auto_now_add=True)
 
-    updated_at = models.DateTimeField(auto_now=True)\
+    updated_at = models.DateTimeField(auto_now=True)
 
 
     def __str__(self):
