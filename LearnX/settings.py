@@ -166,15 +166,21 @@ AUTHENTICATION_BACKENDS  = ["django.contrib.auth.backends.ModelBackend",
                            "accounts.backends.EmailBackend",
                            "accounts.backends.PhoneBackend",]
 
-# REST_FRAMEWORK = {
-#     'DEFAULT_THROTTLE_CLASSES': [
-#         'rest_framework.throttling.AnonRateThrottle',
-#         'rest_framework.throttling.UserRateThrottle'
-#     ],
-#     'DEFAULT_THROTTLE_RATES': {
-#         'anon': '1/minute',
-#         'user': '3/minute'
-#     }
-# }
+REST_FRAMEWORK = {
 
-# CORS_ALLOW_ALL_ORIGINS = True
+    'DEFAULT_AUTHENTICATION_CLASSES': [
+        'rest_framework.authentication.TokenAuthentication',
+        'rest_framework_simplejwt.authentication.JWTAuthentication',
+    ],
+
+    # 'DEFAULT_THROTTLE_CLASSES': [
+    #     'rest_framework.throttling.AnonRateThrottle',
+    #     'rest_framework.throttling.UserRateThrottle'
+    # ],
+    # 'DEFAULT_THROTTLE_RATES': {
+    #     'anon': '1/minute',
+    #     'user': '3/minute'
+    # }
+}
+
+CORS_ALLOW_ALL_ORIGINS = True

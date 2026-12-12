@@ -113,7 +113,7 @@ Content-Type:  application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
 {
-    "title": " App Development",
+    "title": " App Development july",
     "language": "fluter",
     "description": "Learn to app development",
     "duration": "6 Months",
@@ -157,7 +157,7 @@ Authorization: Token aee60a8fd36e49277dad070f598daaa27823e1c7
 
 #api for add module
 ###
-POST http://127.0.0.1:8000/modules/8/unit/
+POST http://127.0.0.1:8000/modules/10/unit/
 Content-Type: application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
@@ -202,7 +202,7 @@ Authorization: Token aee60a8fd36e49277dad070f598daaa27823e1c7
 
 #api for add to task
 ###
-POST http://127.0.0.1:8000/tasks/13/assignment/
+POST http://127.0.0.1:8000/tasks/14/assignment/
 Content-Type: application/json
 Authorization: Token d5e933df747a6e30dad66d967309663033c46c79
 
