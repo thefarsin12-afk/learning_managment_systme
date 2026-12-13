@@ -1,83 +1,86 @@
-# 🚀 LearnX – Learning Management System (LMS)
+# 🎓 LearnX – Learning Management System (LMS)
 
-**LearnX** is a backend-focused Learning Management System developed using Python, Django REST Framework, and MySQL. It provides a structured platform where trainers can manage courses and learning materials, while students can enroll in courses, access learning content, and submit course reviews.
+**LearnX** is a Learning Management System designed to connect trainers and students through an organized online learning platform.
 
-The project is currently under development.
+The platform allows trainers to create and manage courses, modules, tasks, and lessons, while students can enroll in courses and access learning materials.
 
-## 🎯 Project Overview
+Currently, the backend development is completed, and frontend development is in progress.
 
-LearnX supports two types of users:
+## 🚀 Project Status
 
-- **Trainer** – Creates and manages courses, modules, and lessons.
-- **Student** – Explores available courses, enrolls in courses, accesses learning materials, and submits course reviews.
+- Backend Development: Completed
+- Frontend Development: In Progress
 
-## 👥 User Roles & Features
+## ✨ Key Features
 
-### 👨‍🏫 Trainer
+### 👤 User Management
+- Custom User Model using Django.
+- Two user roles: Trainer and Student.
+- Custom Authentication.
+- Token Authentication and JWT Authentication.
+- Separate Trainer and Student Profiles.
+- Automatic Profile Creation using Django Signals.
+- Email Sending System.
 
-- User registration and authentication.
-- Manage trainer profiles.
-- Create and manage courses.
-- Add modules to courses.
-- Add lessons to modules.
-- Manage course learning content.
+### 🔐 Authentication & Authorization
+- Role-Based Access Control.
+- Custom Permissions.
+- Protected API Endpoints.
+- User Authentication and Authorization.
 
-### 🎓 Student
+### 📚 Course Management
+- Trainers can create and manage courses.
+- Trainers can organize courses into modules.
+- Trainers can add lessons and learning materials.
+- Students can browse and enroll in courses.
+- Enrollment Management.
 
-- User registration and authentication.
-- Manage student profiles.
-- Browse available courses.
-- Enroll in courses.
-- Access enrolled course content.
-- View modules and lessons.
-- Submit course reviews and ratings.
+### 📝 Task & Review Management
+- Task Management.
+- Review and Feedback System.
+- Course Rating and Feedback.
+
+### ⚙️ API Features
+- RESTful API Development.
+- Django REST Framework Serializers.
+- Model Validation.
+- Django ORM Queries.
+- Generic API Views.
+- API Throttling.
+- CORS Configuration.
 
 ## 🛠️ Technologies Used
 
-| Technology            | Purpose                     |
-| --------------------- | --------------------------- |
-| Python                | Backend Programming         |
-| Django                | Backend Framework           |
-| Django REST Framework | REST API Development        |
-| MySQL                 | Database                    |
-| REST API              | Client-Server Communication |
-| Git & GitHub          | Version Control             |
+| Category | Technologies |
+|---|---|
+| Backend | Python, Django |
+| API Development | Django REST Framework |
+| Database | MySQL |
+| Authentication | Token Authentication, JWT |
+| Frontend | React.js, HTML, CSS, JavaScript |
+| API Testing | Postman (Task Module API Testing) |
+| Version Control | Git, GitHub |
 
-## 📂 Project Applications
+## 🏗️ Project Architecture
 
-The backend is organized into separate Django applications for better code organization and maintainability.
+LearnX follows a role-based architecture with two main user types:
 
-| Application | Description                                        |
-| ----------- | -------------------------------------------------- |
-| Account     | User authentication, roles, and profile management |
-| Course      | Course creation and management                     |
-| Module      | Course module management                           |
-| Lesson      | Lesson creation and management                     |
-| Enrollment  | Student course enrollment and management           |
-| Review      | Course reviews, feedback, and rating management    |
+**1. Trainer**
+- Create and manage courses.
+- Add modules to courses.
+- Create lessons and tasks.
+- Manage course content.
 
-## 🔄 Application Workflow
+**2. Student**
+- Register and log in.
+- Browse available courses.
+- Enroll in courses.
+- Access course modules and lessons.
+- Submit reviews and feedback.
 
-1. Users register as either a Trainer or Student.
-2. Trainers create courses.
-3. Trainers add modules to their courses.
-4. Trainers add lessons to modules.
-5. Students browse available courses.
-6. Students enroll in courses.
-7. Enrolled students access course modules and lessons.
-8. Students submit reviews and ratings for their enrolled courses.
+## ⚙️ Backend Setup
 
-## 📈 Development Progress
-
-- [x] Account Application
-- [x] Course Application
-- [x] Module Application
-- [x] Lesson Application
-- [x] Enrollment Application
-- [x] Review Application
-- [ ] Complete API integration and testing
-
-## ⚙️ Installation & Setup
+Follow these steps to run the backend locally.
 
 ### 1. Clone the Repository
 
@@ -97,7 +100,7 @@ cd learning_managment_systme
 python -m venv venv
 ```
 
-### 4. Activate Virtual Environment
+### 4. Activate the Virtual Environment
 
 **Windows:**
 
@@ -111,9 +114,9 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 6. Configure Database
+### 6. Configure the Database
 
-Configure your MySQL database settings in `settings.py` or your environment configuration.
+Create a MySQL database and configure your database credentials in the Django settings or environment variables.
 
 ### 7. Apply Migrations
 
@@ -128,28 +131,41 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-The development server will be available at:
+The backend server will be available at:
 
 ```text
 http://127.0.0.1:8000/
 ```
 
-## 🔗 GitHub Repository
+## 🔮 Future Improvements
 
-[LearnX – Learning Management System](https://github.com/thefarsin12-afk/learning_managment_systme)
+- Complete the React.js frontend.
+- Integrate frontend with backend REST APIs.
+- Improve the user dashboard.
+- Add more learning management features.
 
-## 🚧 Project Status
+## 📌 Learning Outcomes
 
-**Currently Under Development**
+Through this project, I gained practical experience in:
 
-LearnX is an ongoing backend development project. Core applications for accounts, courses, modules, lessons, enrollments, and reviews have been developed. API integration, testing, and further improvements are ongoing.
+- Building REST APIs using Django REST Framework.
+- Implementing custom user authentication.
+- Managing role-based permissions.
+- Working with MySQL and Django ORM.
+- Using Django Signals for automatic profile creation.
+- Implementing email functionality.
+- Handling API validation and throttling.
+- Managing project development using Git and GitHub.
 
 ## 👨‍💻 Developer
 
 **Muhammed Farsin M**
 
 - GitHub: [@thefarsin12-afk](https://github.com/thefarsin12-afk)
+- LinkedIn: [Muhammed Farsin](https://www.linkedin.com/in/thefarsii/)
 
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+**Built with Python, Django REST Framework and MySQL.**
